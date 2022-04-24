@@ -1,5 +1,5 @@
 3a:
-> This program is intended to be a ping pong inspired game that could serve as a 'brain-break' so students can take in between their work in a more interactive way that wouldn't be as addicting as other games. It would be a short break for individuals to contrast the more academic aspects of student's lives.
+> This program is intended to be a ping pong-inspired game that could serve as a 'brain-break' so students can take breaks in between their work in a more interactive way that wouldn't be as addicting as other games. It would be a short break for individuals to contrast the more academic aspects of students' lives. The program is a two-player game that uses WASD and the up and down keys to control each paddle. 
 
 
 3b: (i)
