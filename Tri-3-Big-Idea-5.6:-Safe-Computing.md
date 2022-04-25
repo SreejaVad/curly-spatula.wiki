@@ -11,14 +11,14 @@
 
 ### 5.6 Activity
 1. Describe PII you have seen on project in CompSci Principles.
-> 
+> In CSP, the CRUD that needs to be entered was an example of the PII stuff I have seen. Since we are entering information such as email and phone numbers, this is information that should be protected. 
 2. What are your feelings about PII and your exposure?
-> 
+> In the age of technology, it is important that individuals stay vigilant on what they post online. Whether it be comments on social media or actual posts, all of this information can be traced back to you. 
 3. Describe good and bad passwords? What is another step that is used to assist in authentication.
-> 
+> Good passwords are made up of a few key components including randomness, complexity and length. If your password is predictable, simple and or/short, chances are it is less secure. A combination of random letters, numbers and characters will be less likely to be hacked into.
 4. Try to describe Symmetric and Asymmetric encryption.
-> 
+> Symmetric encryption uses the same key to encrypt and decrypt data making it very easy to use. Asymmetric encryption uses a public key to encrypt data and a private key to decrypt information.
 5. Provide and example of encryption we used in deployment.
-> 
+> During deployment, something that we used was certbot. This was something that allowed us to ensure that out website was secure. 
 6. Describe a phishing scheme you have learned about the hard way. Describe some other phishing techniques.
-> 
+> I don't think there are an phishing schemes I have learned about in a hard way, however, I have definitely encountered it. I will often get emails or texts claiming to be from my bank and asking to enter in my information. Things like these are fake and are just a way to gain access to personal information. 
