@@ -6,7 +6,7 @@
 <p align="Left">
   <img 
     width="350"
-    height="330"
+    height="310"
     src="https://user-images.githubusercontent.com/89220356/165795315-1cc7253a-486d-49a3-82e1-b032a6e6be98.png">
 </p>
 
@@ -32,7 +32,7 @@
 <p align="Left">
   <img 
     width="270"
-    height="150"
+    height="140"
     src="https://user-images.githubusercontent.com/89220356/165817910-49cfb3b4-d477-4722-aabb-471d4d6a6267.png">
 
 3c : (iii) (iv)
