@@ -3,21 +3,44 @@
 
 
 3b: (i)
-
-<img width="368" alt="image" src="https://user-images.githubusercontent.com/89220356/165795315-1cc7253a-486d-49a3-82e1-b032a6e6be98.png">
+<p align="Left">
+  <img 
+    width="300"
+    height="300"
+    src="https://user-images.githubusercontent.com/89220356/165795315-1cc7253a-486d-49a3-82e1-b032a6e6be98.png">
+</p>
 
 3b: (ii)
-
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/89220356/165795651-1f401eed-bf12-48e2-902b-511e48203b54.png">
+<p align="Left">
+  <img 
+    width="350"
+    height="250"
+    src="https://user-images.githubusercontent.com/89220356/165795651-1f401eed-bf12-48e2-902b-511e48203b54.png">
+</p>
 
 3b: (iii) (iv) (v)
 
 
 3c: (i)
 
-
 3c: (ii)
 
+3c : (iii) (iv)
 
-3d:
+3d: (i)
 
+First Call:
+
+Second Call:
+
+3d: (ii) 
+
+Condition(s) tested by the first call:
+
+Condition(s) tested by the second call:
+
+3d: (iii)
+
+Result of the first call:
+
+Result of the second call:
