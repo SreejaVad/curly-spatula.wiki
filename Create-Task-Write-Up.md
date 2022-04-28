@@ -19,28 +19,29 @@
 </p>
 
 3b: (iii) (iv) (v)
-
+> 
 
 3c: (i)
 
 3c: (ii)
 
 3c : (iii) (iv)
+> 
 
 3d: (i)
 
-First Call:
+> First Call:
 
-Second Call:
+> Second Call:
 
 3d: (ii) 
 
-Condition(s) tested by the first call:
+> Condition(s) tested by the first call:
 
-Condition(s) tested by the second call:
+> Condition(s) tested by the second call:
 
 3d: (iii)
 
-Result of the first call:
+> Result of the first call:
 
-Result of the second call:
+> Result of the second call:
