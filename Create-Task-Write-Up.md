@@ -5,8 +5,8 @@
 3b: (i)
 <p align="Left">
   <img 
-    width="300"
-    height="300"
+    width="350"
+    height="330"
     src="https://user-images.githubusercontent.com/89220356/165795315-1cc7253a-486d-49a3-82e1-b032a6e6be98.png">
 </p>
 
@@ -22,8 +22,18 @@
 > 
 
 3c: (i)
+<p align="Left">
+  <img 
+    width="375"
+    height="190"
+    src="https://user-images.githubusercontent.com/89220356/165817766-196765cb-5fc3-49a6-84fa-f8f58ab902d3.png">
 
 3c: (ii)
+<p align="Left">
+  <img 
+    width="270"
+    height="150"
+    src="https://user-images.githubusercontent.com/89220356/165817910-49cfb3b4-d477-4722-aabb-471d4d6a6267.png">
 
 3c : (iii) (iv)
 > 
