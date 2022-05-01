@@ -1,5 +1,5 @@
-3a: (i) (ii) (iii)
-> This program is intended to be a ping pong-inspired game that could serve as a 'brain-break' so students can take breaks in between their work in a more interactive way that wouldn't be as addicting as other games. It would be a short time out for individuals to contrast the more academic aspects of students' lives. The program is a two-player game that uses WASD and the up and down keys to control each paddle. As the players move the up and down keys more, the input, the output results in the paddles moving up and down and the ball being moved to both sides of the screen.
+3a: (i) (ii) (iii) (147 words)
+> This program is intended to be a ping pong-inspired game that could serve as a 'brain-break' so students can take short intermissions in between their work in a more interactive way that wouldn't be as addicting as other video games and that could contrast the more academic aspects of their lives. This program is written in python and is a two-player game that uses the "W" & "S" and "UP" & "DOWN" keys to control each paddle. This game uses a GUI framework called "simplegui" to support windowing (frame) capabilities, window draw, and key handlers. The draw handler is responsible for drawing on the window so the viewer sees the updates of the game instantaneously.  As the players move the "UP" and "DOWN" keys, the input, the output results in the paddles moving up and down and the ball being moved to both sides of the screen. 
 
 
 3b: (i)
