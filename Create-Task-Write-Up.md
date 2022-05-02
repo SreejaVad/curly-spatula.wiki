@@ -18,8 +18,8 @@
     src="https://user-images.githubusercontent.com/89220356/166173401-8e4dc872-800d-4ef1-98a8-2eee90f8e43b.png">
 </p>
 
-3b: (iii) (iv) (v)
-> 
+3b: (iii) (iv) (v) (195 words)
+> The names of the lists being used in this response is "ball_position[0, 0]" and "ball_velocity[0, 0]". Ball_position is a list of x, y values of the "ball_position" on the frame (ping-pong table) while "ball_velocity" is a list of velocity vectors that are used to compute new corresponding x, y values of the position. The list was used to help manage the indexes in terms of the position of (x,y) as well as the velocity of (x,y). Initial velocity vector list values are set to 0 and then incremented by random values based on direction. If direction is true, then the ball moves towards top right as the "y" value of velocity vector is negated and y value of ball position decreases. Same reason for false case where both x and y positions decreases and ball moves towards top left. We took list for both position and velocity vectors so that we can access list values with their indexes corresponding to x and y respectively. If we use variables other than list, we may have to define pos_x, pos_y for position and vel_x, vel_y for velocity respectively.
 
 3c: (i)
 <p align="Left">
