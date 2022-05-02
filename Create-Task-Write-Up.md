@@ -1,5 +1,3 @@
-https://py2.codeskulptor.org/#user49_RqH3NC6Ooe_1.py 
-
 3a: (i) (ii) (iii) (147 words)
 > This program is intended to be a ping pong-inspired game that could serve as a 'brain-break' so students can take short intermissions in between their work in a more interactive way that wouldn't be as addicting as other video games and that could contrast the more academic aspects of their lives. This program is written in python and is a two-player game that uses the "W" & "S" and "UP" & "DOWN" keys to control each paddle. This game uses a GUI framework called "simplegui" to support windowing (frame) capabilities, window draw, and key handlers. The draw handler is responsible for drawing on the window so the viewer sees the updates of the game instantaneously.  As the players move the "UP" and "DOWN" keys, the input, the output results in the paddles moving up and down and the ball being moved to both sides of the screen. 
 
@@ -27,9 +25,21 @@ https://py2.codeskulptor.org/#user49_RqH3NC6Ooe_1.py
 3c: (i)
 <p align="Left">
   <img 
-    width="375"
-    height="190"
-    src="https://user-images.githubusercontent.com/89220356/165817766-196765cb-5fc3-49a6-84fa-f8f58ab902d3.png">
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166186078-b2ee12a3-450a-4441-a2ee-d299d44ca7da.png">
+<p align="Left">
+  <img 
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166186140-f5856cbe-0a17-475b-b473-4ee5c665fc5d.png">
+<p align="Left">
+  <img 
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166186167-99c159fb-0523-4e5b-a7c9-3c93e486e777.png">
+
+
 
 3c: (ii)
 <p align="Left">
