@@ -1,7 +1,6 @@
 3a: (i) (ii) (iii) (147 words)
 > This program is intended to be a ping pong-inspired game that could serve as a 'brain-break' so students can take short intermissions in between their work in a more interactive way that wouldn't be as addicting as other video games and that could contrast the more academic aspects of their lives. This program is written in python and is a two-player game that uses the "W" & "S" and "UP" & "DOWN" keys to control each paddle. This game uses a GUI framework called "simplegui" to support windowing (frame) capabilities, window draw, and key handlers. The draw handler is responsible for drawing on the window so the viewer sees the updates of the game instantaneously.  As the players move the "UP" and "DOWN" keys, the input, the output results in the paddles moving up and down and the ball being moved to both sides of the screen. 
 
-
 3b: (i)
 <p align="Left">
   <img 
@@ -39,32 +38,41 @@
     height=""
     src="https://user-images.githubusercontent.com/89220356/166186167-99c159fb-0523-4e5b-a7c9-3c93e486e777.png">
 
-
-
 3c: (ii)
 <p align="Left">
   <img 
-    width="270"
-    height="140"
-    src="https://user-images.githubusercontent.com/89220356/165817910-49cfb3b4-d477-4722-aabb-471d4d6a6267.png">
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166186961-b419aadf-65bd-42c6-81b3-1702e34dbe81.png">
 
-3c : (iii) (iv)
-> 
+3c : (iii) (iv) (250 words)
+> I am using the simplegui module for User Interface. This module offers a frame that is nothing but a window. We can register event handlers such as draw hander (in our case, "update") who is responsible for drawing on the canvas. After the frame is started, the registered draw handler is invoked about 60 times per second and updates the canvas as per the code in the draw handler (update) function. Code in this function draws the table, updates the ball position, and checks whether the ball is touching the paddle or not. If not touching the paddle, the opponent scores a point. Negates the "y" velocity vector when the ball touches either the top or bottom borders of the table. The score is updated on the screen. The " update" function draws ping-pong table borders, middle line, and left and right paddles. The "ball_init" function sets the ball position at the middle of the board and sets velocity vectors to some random values. The update function moves the ball position from its current position by adding velocity vectors. Also checks whether the ball is touching either the top or the bottom border of the table. If touches, the ball's vertical vector is reversed so that ball bounces back. If the ball touches the paddle, the horizontal vector is reversed so that the ball bounces in the horizontal direction. If the ball doesn't touch the paddle, the ball starts in the middle of the table.
 
+
+(127 Words)
 3d: (i)
+> First Call: ball_init(True)
+This function initializes the ball position to the middle of the ping-pong table. The velocity vectors list values are set to some random values. The argument value is "True" and the vertical velocity vector (y)value is negated.
 
-> First Call:
-
-> Second Call:
+> Second Call: ball_init(False)
+The argument value is "False", both the horizontal (x) & vertical velocity vector (y) values are negated.
 
 3d: (ii) 
 
-> Condition(s) tested by the first call:
+> Condition(s) tested by the first call: 
+
+if direction:
+        ball_velocity[0] = ball_velocity[0]
+        ball_velocity[1] = - ball_velocity[1]
 
 > Condition(s) tested by the second call:
 
+else:
+        ball_velocity[0] = - ball_velocity[0]
+        ball_velocity[1] = - ball_velocity[1]
+
 3d: (iii)
 
-> Result of the first call:
+> Result of the first call: The direction value "True" is tested here and the ball initially starts going to the top right of the table as the velocity vertical vector is negated.
 
-> Result of the second call:
+> Result of the second call:The direction value "False" is tested here and the ball initially starts going to the top left of the table as both horizontal & vertical velocity vectors are negated.
