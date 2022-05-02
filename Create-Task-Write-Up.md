@@ -5,17 +5,17 @@
 3b: (i)
 <p align="Left">
   <img 
-    width="350"
-    height="310"
-    src="https://user-images.githubusercontent.com/89220356/165795315-1cc7253a-486d-49a3-82e1-b032a6e6be98.png">
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166173498-f64e277f-e16e-4643-88a1-49cbd52deff8.png">
 </p>
 
 3b: (ii)
 <p align="Left">
   <img 
-    width="350"
-    height="250"
-    src="https://user-images.githubusercontent.com/89220356/165795651-1f401eed-bf12-48e2-902b-511e48203b54.png">
+    width="550"
+    height=""
+    src="https://user-images.githubusercontent.com/89220356/166173401-8e4dc872-800d-4ef1-98a8-2eee90f8e43b.png">
 </p>
 
 3b: (iii) (iv) (v)
